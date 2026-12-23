@@ -7,11 +7,13 @@ body {
     height: 100vh;
     background-color: #121212;
     color: white;
-    font-family: Arial, sans-serif;
+    font-family: serif, sans-serif;
 }
 
 canvas {
-    border: 1px solid white;
+    border: 2px solid white;
     height: 300px;
     width: 800px;
+    background-color: "red";
 }
+
