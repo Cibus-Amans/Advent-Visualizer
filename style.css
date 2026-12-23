@@ -17,3 +17,7 @@ canvas {
     background-color: "red";
 }
 
+p {
+    font-size: 12px;
+    color: gray;
+}
